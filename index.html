@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos de Redes Avanzadas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+        .video-card {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 min-h-screen">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-6">
+                <i class="fas fa-network-wired text-6xl mb-4"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Videos de Redes Avanzadas</h1>
+            <p class="text-xl text-blue-100 max-w-2xl mx-auto text-justify">
+                Colección de videos prácticos sobre enrutamiento, protocolos y arquitecturas de redes modernas
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            
+            <!-- Video 1: Enrutamiento Estático y Dinámico RIP v2 -->
+            <div class="video-card card-hover bg-gray-800 rounded-2xl overflow-hidden shadow-xl">
+                <div class="bg-gradient-to-r from-blue-600 to-blue-800 p-6">
+                    <div class="flex items-center justify-between">
+                        <span class="bg-blue-500 text-white text-sm px-3 py-1 rounded-full font-medium">
+                            <i class="fas fa-play-circle mr-2"></i>Video Práctico
+                        </span>
+                        <span class="text-blue-200 text-sm">
+                            <i class="fas fa-clock mr-1"></i>Lección
+                        </span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold text-white mb-3">
+                        Enrutamiento Estático y Dinámico RIP Version 2
+                    </h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed text-justify">
+                        Video práctico donde se explica y configura el enrutamiento estático y dinámico utilizando el protocolo RIP versión 2. 
+                        Incluye configuración paso a paso y verificación de funcionamiento.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-gray-700 text-gray-300 text-xs px-3 py-1 rounded-full">RIP v2</span>
+                        <span class="bg-gray-700 text-gray-300 text-xs px-3 py-1 rounded-full">Enrutamiento</span>
+                        <span class="bg-gray-700 text-gray-300 text-xs px-3 py-1 rounded-full">Configuración</span>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1jeUnYgbogdhpJsfEYX8tKhccDeMuvmPf" 
+                       target="_blank"
+                       class="inline-flex items-center justify-center w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200">
+                        <i class="fab fa-google-drive mr-2"></i>
+                        Ver en Google Drive
+                    </a>
+                </div>
+            </div>
+
+            <!-- Video 2: Conceptos Fundamentales -->
+            <div class="video-card card-hover bg-gray-800 rounded-2xl overflow-hidden shadow-xl">
+                <div class="bg-gradient-to-r from-cyan-600 to-cyan-800 p-6">
+                    <div class="flex items-center justify-between">
+                        <span class="bg-cyan-500 text-white text-sm px-3 py-1 rounded-full font-medium">
+                            <i class="fas fa-presentation mr-2"></i>Exposición
+                        </span>
+                        <span class="text-cyan-200 text-sm">
+                            <i class="fas fa-book mr-1"></i>Teoría
+                        </span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold text-white mb-3">
+                        Conceptos Fundamentales de Redes Avanzadas
+                    </h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed text-justify">
+                        Exposición sobre los conceptos fundamentales de redes avanzadas, cubriendo protocolos, 
+                        topologías y arquitecturas modernas que se utilizan en las redes actuales.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-gray-700 text-gray-300 text-xs px-3 py-1 rounded-full">Protocolos</span>
+                        <span class="bg-gray-700 text-gray-300 text-xs px-3 py-1 rounded-full">Topologías</span>
+                        <span class="bg-gray-700 text-gray-300 text-xs px-3 py-1 rounded-full">Arquitecturas</span>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1oQ1pGZDnxzLuBSwcjPUbp8x4DCgHwf3P" 
+                       target="_blank"
+                       class="inline-flex items-center justify-center w-full bg-cyan-600 hover:bg-cyan-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200">
+                        <i class="fab fa-google-drive mr-2"></i>
+                        Ver en Google Drive
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Info Section -->
+        <div class="max-w-3xl mx-auto mt-16 text-center">
+            <div class="bg-gray-800 rounded-2xl p-8">
+                <i class="fas fa-info-circle text-4xl text-blue-400 mb-4"></i>
+                <h3 class="text-xl font-bold text-white mb-3">¿Cómo acceder a los videos?</h3>
+                <p class="text-gray-300 leading-relaxed text-justify">
+                    Haz clic en el botón "Ver en Google Drive" de cada video para ser redirigido a la carpeta de Google Drive 
+                    donde se encuentran todos los materiales. Desde allí podrás reproducir los videos directamente o descargarlos.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-8 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-2">
+                <i class="fas fa-graduation-cap mr-2"></i>
+                Manejo de Redes Avanzadas - 5to Semestre
+            </p>
+            <p class="text-sm">
+                ITECSUR - Educación Superior TSUDS
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
